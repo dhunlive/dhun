@@ -30,6 +30,7 @@ testing build against the dev server; revisit each before production.
 | **Privacy policy** | `https://dhunlive.com/privacy` |
 | **App access** | *All or some functionality is restricted.* Instructions: "Tick the box agreeing to the Terms and Privacy Policy, tap Phone, enter any Indian mobile number (for example 9000000001) and tap Send code. On this test server the 6-digit code is shown on the next screen; enter it. Set a name and a date of birth at least 18 years ago." No username or password needed. |
 | **Ads** | No, the app does not contain ads. |
+| **Advertising ID** | No. (Checked: the testing build's manifest has no `AD_ID` permission. Re-check if an ads or analytics SDK is ever added.) |
 | **Content rating** | Category: **Social, communication or dating** → *Social*. Violence, sexual content, profanity, drugs: **No**. Simulated gambling: **No**. Users can interact or exchange content: **Yes**. Shares the user's current location: **No**. Allows purchases of digital goods: **Yes**. Unrestricted internet / web browsing: **No**. |
 | **Target audience** | **18 and over** only. Appeals to children: **No**. |
 | **News app** | No. |
