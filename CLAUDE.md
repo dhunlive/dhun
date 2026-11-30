@@ -864,7 +864,7 @@ developer account (personal, `dev@dhunlive.com`; switching it to an organisation
 needs a D-U-N-S number and a verified `dhunlive.com`, then Settings › Account details ›
 Change account type).
 
-**Now unblocked by the entity, still at zero:** D-U-N-S number · TRAI DLT or WhatsApp
+**Now unblocked by the entity:** D-U-N-S number (requested from D&B India 2026-12-01, reference `DR120120263852030022`, for the Play organisation switch) · TRAI DLT or WhatsApp
 Business verification · Razorpay + RazorpayX KYC · **CA: TDS section in
 writing** · CA: agency commission TDS (likely 194H) · RTC vendor on real pricing ·
 gaming-law written opinion · Hive account · **for M21: a DigitalOcean account and token,
