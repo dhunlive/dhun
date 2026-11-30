@@ -24,8 +24,8 @@ These are on the page as placeholders and must be real before launch:
 1. **The Grievance Officer's name.** IT Rules 2021 require the name and contact to be
    published. Replace `contact.grievanceName` in both languages in `content/copy.tsx`.
 2. **The company's legal details.** The operator is **Vibrix Technologies Private Limited**
-   (incorporated 2026-11-30); the footer and the privacy policy name it. Still to add: the
-   CIN and the registered office address in the footer. "Dhunlive" is the brand and domain,
+   (incorporated 2026-11-30); the footer and the privacy policy name it. The footer carries
+   the CIN (U62010DC2026PTC476598) and the registered office address (2026-12-01). "Dhunlive" is the brand and domain,
    never the legal name.
 3. **The mailboxes.** `support@`, `grievance@`, `hosts@` and `partners@dhunlive.com` must
    exist, as aliases on `dev@` at least. Every one is linked from the page.

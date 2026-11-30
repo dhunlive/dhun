@@ -42,7 +42,14 @@ export interface Copy {
     deleteBody: string;
     deleteLink: string;
   };
-  foot: { delete: string; privacy: string; terms: string; home: string };
+  foot: {
+    delete: string;
+    privacy: string;
+    terms: string;
+    home: string;
+    cin: string;
+    office: string;
+  };
   del: {
     eyebrow: string;
     title: string;
@@ -197,6 +204,8 @@ export const en: Copy = {
     privacy: 'Privacy policy',
     terms: 'Terms of service (before launch)',
     home: 'Home',
+    cin: 'CIN U62010DC2026PTC476598',
+    office: 'Registered office: H.No. 94, 3rd Floor, East Side, New Layalpur, Shahdara, Delhi 110051',
   },
   del: {
     eyebrow: 'Your account',
@@ -529,6 +538,8 @@ export const hi: Copy = {
     privacy: 'प्राइवेसी पॉलिसी',
     terms: 'सेवा की शर्तें (लॉन्च से पहले)',
     home: 'होम',
+    cin: 'CIN U62010DC2026PTC476598',
+    office: 'पंजीकृत कार्यालय: H.No. 94, 3rd Floor, East Side, New Layalpur, Shahdara, Delhi 110051',
   },
   del: {
     eyebrow: 'आपका अकाउंट',

@@ -62,7 +62,11 @@ export function Footer({ copy, lang, home = false }: { copy: Copy; lang: Lang; h
   return (
     <footer className="foot">
       <div className="wrap">
-        <p>© 2026 Vibrix Technologies Private Limited</p>
+        <div className="legal">
+          <p>© 2026 Vibrix Technologies Private Limited</p>
+          <p>{copy.foot.cin}</p>
+          <p>{copy.foot.office}</p>
+        </div>
         <ul>
           {home ? (
             <li>

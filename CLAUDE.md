@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | App | **Dhun** (Play Store title **Dhun Live**) |
-| Company | **Vibrix Technologies Private Limited** — incorporated (founder, 2026-11-30); CIN and registered office still to be recorded |
+| Company | **Vibrix Technologies Private Limited** — incorporated 2026-11-30 · CIN `U62010DC2026PTC476598` · registered office H.No. 94, 3rd Floor, East Side, New Layalpur, Shahdara, Delhi 110051 |
 | Website | `dhunlive.com` (live, Vercel) |
 | App domain | `dhun.live` — reads as the brand plus the TLD |
 | Package | **`com.dhunlive.dhun`** — uploaded to Play, now permanent |

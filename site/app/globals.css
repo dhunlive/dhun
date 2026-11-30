@@ -856,6 +856,15 @@ p {
   gap: 8px 24px;
 }
 
+.foot .legal p {
+  margin: 0;
+}
+
+.foot .legal p + p {
+  margin-top: 4px;
+  font-size: 0.8125rem;
+}
+
 .foot a {
   color: var(--ink-2);
 }
