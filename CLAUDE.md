@@ -1,23 +1,23 @@
 # Dhun — Project Memory
 
-**Dhun** (*dhun* — melody, tune), by **Dhunlive Private Limited**.
+**Dhun** (*dhun* — melody, tune), by **Vibrix Technologies Private Limited**.
 
 | | |
 |---|---|
-| App | **Dhun** |
-| Company | **Dhunlive Private Limited** |
-| Company domain | `dhunlive.in` |
+| App | **Dhun** (Play Store title **Dhun Live**) |
+| Company | **Vibrix Technologies Private Limited** — incorporated (founder, 2026-11-30); CIN and registered office still to be recorded |
+| Website | `dhunlive.com` (live, Vercel) |
 | App domain | `dhun.live` — reads as the brand plus the TLD |
-| Package | **`com.dhunlive.dhun`** |
+| Package | **`com.dhunlive.dhun`** — uploaded to Play, now permanent |
 
 The package identifier is the one string that can never change after the first Play Store
-upload. A later app rename leaves it harmless, exactly as `com.twitter.android` survived the
-move to X.
+upload. It names the brand, not the company, and stays harmless exactly as
+`com.twitter.android` survived the move to X. **"Dhunlive" is a brand and domain, never the
+legal entity** — anything that names who runs Dhun (site footer, privacy policy, Play
+listing, invoices, terms) says Vibrix Technologies Private Limited.
 
-Still to verify before filing: MCA name search for **Dhunlive** (bare *Dhun* is a common
-Hindi word, so expect existing companies — *Dhunlive* is the distinctive part), IP India
-classes 9/38/41, and the **Play Store listing title**, which is first-come and where a short
-common word is most likely already taken.
+Still to verify: IP India classes 9/38/41 for **Dhun**. The Play Store title is settled as
+"Dhun Live".
 
 India-first live streaming + voice/video party room social app (Bigo Live / Poppo Live
 model) with a virtual gifting economy. Solo founder in Delhi (full-stack: React Native +
@@ -854,14 +854,18 @@ not exist yet, and the things most likely to kill this are people problems —
 
 ---
 
-## Track 0 — external lead times, all still at ZERO
+## Track 0 — external lead times
 
 Nothing here needs code, everything has weeks of lead time, and each one blocks a
-milestone. **Incorporation is the critical path** — DLT, Razorpay KYC and the Play
-developer account all queue behind the entity existing.
+milestone.
 
-Incorporation (name now settled) · TRAI DLT or WhatsApp Business verification ·
-Google Play developer account · Razorpay + RazorpayX KYC · **CA: TDS section in
+**Done:** incorporation (Vibrix Technologies Private Limited, 2026-11-30) · Google Play
+developer account (personal, `dev@dhunlive.com`; switching it to an organisation account
+needs a D-U-N-S number and a verified `dhunlive.com`, then Settings › Account details ›
+Change account type).
+
+**Now unblocked by the entity, still at zero:** D-U-N-S number · TRAI DLT or WhatsApp
+Business verification · Razorpay + RazorpayX KYC · **CA: TDS section in
 writing** · CA: agency commission TDS (likely 194H) · RTC vendor on real pricing ·
 gaming-law written opinion · Hive account · **for M21: a DigitalOcean account and token,
 dhun.live nameservers at DigitalOcean, a LiveKit Cloud project, two private R2 buckets
@@ -875,7 +879,7 @@ dhun.live nameservers at DigitalOcean, a LiveKit Cloud project, two private R2 b
 |---|---|---|---|
 | 1 | Niche / positioning (audio-first + one regional language recommended) | Founders | OPEN — no longer blocks the name, but still shapes M5 (audio-only vs video rooms) |
 | 2 | Equity split + vesting (4yr, 1yr cliff) | Founders | OPEN |
-| 3 | ~~App name~~ | Founders | **DECIDED — Dhun**, company Dhunlive Private Limited. Verification pending: MCA, IP India 9/38/41, Play Store listing title. |
+| 3 | ~~App name~~ | Founders | **DECIDED — Dhun** ("Dhun Live" on Play), company **Vibrix Technologies Private Limited** (incorporated 2026-11-30). Pending: IP India 9/38/41. |
 | 4 | TDS section — 194J (10%, ₹50K threshold) vs 194-O (1%, ₹5L) | CA | OPEN — get it in writing |
 | 5 | ~~RTC vendor~~ | Founder | **DECIDED — LiveKit**, self-hosted. At 10K DAU the managed vendors cost ₹2.7–6.9L/month (20–50% of gross); self-hosted is ₹34–66K. LiveKit is the only one that CAN be self-hosted, and the only one with an official Expo config plugin. Cloud stays available for the beta — same SDK, same code, different URL. |
 | 6 | Bootstrap runway vs funding timing | Founders | OPEN |

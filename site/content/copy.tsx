@@ -87,7 +87,7 @@ export const en: Copy = {
       'Dhun is a live audio and video app for India. Sing, talk and hang out in party rooms of up to 20 seats, in Hindi, Bhojpuri, Tamil and eleven more languages. 18+ only.',
     deleteTitle: 'Delete your Dhun account',
     deleteDescription:
-      'How to delete your Dhun account, what is deleted, and what Dhunlive keeps and for how long.',
+      'How to delete your Dhun account, what is deleted, and what we keep and for how long.',
   },
   skip: 'Skip to content',
   nav: {
@@ -252,8 +252,8 @@ export const en: Copy = {
       'What the Dhun app collects, why, who it is shared with, how long it is kept, and how to see, correct or delete it.',
     eyebrow: 'Privacy',
     title: 'Privacy policy',
-    updated: 'Last updated 23 November 2026',
-    lede: 'This policy covers the Dhun app and this website, both run by Dhunlive ("we"). It says what we collect, why, who else sees it, how long we keep it, and what you can do about it. We do not sell your data and we do not show ads.',
+    updated: 'Last updated 30 November 2026',
+    lede: 'This policy covers the Dhun app and this website, both run by Vibrix Technologies Private Limited ("we"). It says what we collect, why, who else sees it, how long we keep it, and what you can do about it. We do not sell your data and we do not show ads.',
     sections: [
       {
         title: 'What we collect',
@@ -418,7 +418,7 @@ export const hi: Copy = {
       'Dhun भारत के लिए लाइव ऑडियो और वीडियो ऐप है। 20 सीटों तक वाले पार्टी रूम में गाइए, बात कीजिए और दोस्त बनाइए, हिन्दी, भोजपुरी, तमिल और 11 दूसरी भाषाओं में। सिर्फ़ 18+ के लिए।',
     deleteTitle: 'अपना Dhun अकाउंट डिलीट करें',
     deleteDescription:
-      'अपना Dhun अकाउंट कैसे डिलीट करें, क्या डिलीट होता है, और Dhunlive क्या रखता है और कितने समय तक।',
+      'अपना Dhun अकाउंट कैसे डिलीट करें, क्या डिलीट होता है, और हम क्या रखते हैं और कितने समय तक।',
   },
   skip: 'मुख्य हिस्से पर जाएँ',
   nav: {
@@ -584,8 +584,8 @@ export const hi: Copy = {
       'Dhun ऐप क्या जानकारी लेता है, क्यों, किसके साथ साझा होती है, कितने समय तक रखी जाती है, और आप उसे कैसे देख, सुधार या डिलीट कर सकते हैं।',
     eyebrow: 'प्राइवेसी',
     title: 'प्राइवेसी पॉलिसी',
-    updated: 'आखिरी बदलाव 23 नवंबर 2026',
-    lede: 'यह पॉलिसी Dhun ऐप और इस वेबसाइट पर लागू होती है, दोनों Dhunlive ("हम") चलाता है। इसमें बताया गया है कि हम क्या जानकारी लेते हैं, क्यों, और कौन उसे देखता है, हम उसे कितने समय तक रखते हैं, और आप क्या कर सकते हैं। हम आपका डेटा नहीं बेचते और विज्ञापन नहीं दिखाते।',
+    updated: 'आखिरी बदलाव 30 नवंबर 2026',
+    lede: 'यह पॉलिसी Dhun ऐप और इस वेबसाइट पर लागू होती है, दोनों Vibrix Technologies Private Limited ("हम") चलाती है। इसमें बताया गया है कि हम क्या जानकारी लेते हैं, क्यों, और कौन उसे देखता है, हम उसे कितने समय तक रखते हैं, और आप क्या कर सकते हैं। हम आपका डेटा नहीं बेचते और विज्ञापन नहीं दिखाते।',
     sections: [
       {
         title: 'हम क्या लेते हैं',
