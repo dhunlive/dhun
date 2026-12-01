@@ -70,7 +70,12 @@ Collected (all *required* unless noted; none sold, none for ads):
 Not collected: location, contacts, calendar, files and docs, web history, health, financial
 account details.
 
-## Sending the first closed test for review
+**2026-12-01: closed testing is PUBLISHED.** Submission 1 (closed testing - Alpha, store
+listing, app content, store settings) was approved the day it was sent. versionCode 3 is
+live to the closed-test testers. From here releases can roll out by API with
+`status: completed`; the draft-only restriction is gone.
+
+## Sending the first closed test for review (done)
 
 1. Every **App content** form above, plus the app category.
 2. Test and release › Testing › **Closed testing** › the track › **Countries/regions**: India.
