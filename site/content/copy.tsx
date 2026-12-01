@@ -9,6 +9,17 @@ import type { ReactNode } from 'react';
 
 export type Lang = 'en' | 'hi';
 
+/** A long policy page: privacy, child safety. */
+export interface PolicyDoc {
+  metaTitle: string;
+  metaDescription: string;
+  eyebrow: string;
+  title: string;
+  updated: string;
+  lede: string;
+  sections: { title: string; body?: ReactNode[]; list?: ReactNode[] }[];
+}
+
 export interface Copy {
   meta: { title: string; description: string; deleteTitle: string; deleteDescription: string };
   skip: string;
@@ -45,6 +56,7 @@ export interface Copy {
   foot: {
     delete: string;
     privacy: string;
+    childSafety: string;
     terms: string;
     home: string;
     cin: string;
@@ -69,15 +81,8 @@ export interface Copy {
     againTitle: string;
     againBody: string;
   };
-  privacy: {
-    metaTitle: string;
-    metaDescription: string;
-    eyebrow: string;
-    title: string;
-    updated: string;
-    lede: string;
-    sections: { title: string; body?: ReactNode[]; list?: ReactNode[] }[];
-  };
+  privacy: PolicyDoc;
+  childSafety: PolicyDoc;
   notFound: { title: string; body: string; home: string };
 }
 
@@ -202,6 +207,7 @@ export const en: Copy = {
   foot: {
     delete: 'Delete your account',
     privacy: 'Privacy policy',
+    childSafety: 'Child safety',
     terms: 'Terms of service (before launch)',
     home: 'Home',
     cin: 'CIN U62010DC2026PTC476598',
@@ -413,6 +419,70 @@ export const en: Copy = {
       },
     ],
   },
+  childSafety: {
+    metaTitle: 'Child safety standards · Dhun',
+    metaDescription:
+      'Dhun has zero tolerance for child sexual abuse and exploitation. How we keep minors off the app, how to report, and what we do.',
+    eyebrow: 'Safety',
+    title: 'Child safety standards',
+    updated: 'Last updated 1 December 2026',
+    lede: 'Dhun is run by Vibrix Technologies Private Limited. We have zero tolerance for child sexual abuse and exploitation (CSAE) and child sexual abuse material (CSAM), in any form, anywhere in the app.',
+    sections: [
+      {
+        title: 'What is never allowed',
+        list: [
+          'Any image, video, audio, live stream, message or link that sexualises a child, including drawn, edited or AI-generated material.',
+          'Grooming: befriending, flattering, gifting or messaging a minor to build trust for sexual purposes, or asking a minor for images.',
+          'Sextortion, trafficking, or offering, seeking or arranging contact with a minor.',
+          'Anyone under 18 using Dhun at all.',
+        ],
+      },
+      {
+        title: 'Keeping minors off Dhun',
+        list: [
+          'Dhun is for adults only. We ask for your date of birth at sign-up, and the app does not let anyone under 18 finish.',
+          'On Google Play, Dhun is restricted to users aged 18 and over, and Google Play blocks accounts it knows belong to minors from downloading it.',
+          'Every host gives a face photo that our staff review, and a selfie each time they go live, so we can see who is on camera.',
+          'Buying coins and sending gifts need a confirmed adult account.',
+          'If we learn that an account belongs to someone under 18, we close it.',
+        ],
+      },
+      {
+        title: 'How to report',
+        body: [
+          <>
+            In the app, report any room, profile or message in two taps: open it and choose Report. A person
+            on our team reviews every report. You can also write
+            to <a href="mailto:grievance@dhunlive.com">grievance@dhunlive.com</a> at any time.
+          </>,
+          <>
+            If a child is in immediate danger, call 112. You can also report child sexual abuse material to
+            India&apos;s National Cyber Crime Reporting Portal at{' '}
+            <a href="https://cybercrime.gov.in">cybercrime.gov.in</a>, or call the Childline on 1098.
+          </>,
+        ],
+      },
+      {
+        title: 'What we do',
+        list: [
+          'We remove the content, end the live room and suspend the account straight away. An account suspended for child safety is not restored.',
+          'We keep the report, the account details and anything we captured, so that the authorities can act on it.',
+          'We report child sexual abuse material to Indian law enforcement as the Protection of Children from Sexual Offences Act, 2012 and the Information Technology Act, 2000 require, and to the National Center for Missing & Exploited Children (NCMEC).',
+          'We cooperate fully with lawful requests from the police and other authorities.',
+        ],
+      },
+      {
+        title: 'Contact',
+        body: [
+          <>
+            Our child safety contact can answer questions about how Dhun prevents and handles child sexual
+            abuse material: <a href="mailto:grievance@dhunlive.com">grievance@dhunlive.com</a>. Under the IT
+            Rules, 2021, we acknowledge a complaint within 24 hours.
+          </>,
+        ],
+      },
+    ],
+  },
   notFound: {
     title: "This page isn't here",
     body: 'The link may be old, or the address mistyped.',
@@ -536,6 +606,7 @@ export const hi: Copy = {
   foot: {
     delete: 'अपना अकाउंट डिलीट करें',
     privacy: 'प्राइवेसी पॉलिसी',
+    childSafety: 'बाल सुरक्षा',
     terms: 'सेवा की शर्तें (लॉन्च से पहले)',
     home: 'होम',
     cin: 'CIN U62010DC2026PTC476598',
@@ -741,6 +812,70 @@ export const hi: Copy = {
             लिखें। शिकायत के लिए हमारे शिकायत अधिकारी को{' '}
             <a href="mailto:grievance@dhunlive.com">grievance@dhunlive.com</a> पर लिखें। IT नियम, 2021 के तहत हम
             24 घंटे के अंदर शिकायत की पुष्टि करते हैं और 15 दिन के अंदर उसका समाधान करते हैं।
+          </>,
+        ],
+      },
+    ],
+  },
+  childSafety: {
+    metaTitle: 'बाल सुरक्षा मानक · Dhun',
+    metaDescription:
+      'Dhun बच्चों के यौन शोषण के प्रति बिल्कुल भी सहनशील नहीं है। हम नाबालिगों को ऐप से कैसे दूर रखते हैं, रिपोर्ट कैसे करें, और हम क्या करते हैं।',
+    eyebrow: 'सुरक्षा',
+    title: 'बाल सुरक्षा मानक',
+    updated: 'आखिरी बदलाव 1 दिसंबर 2026',
+    lede: 'Dhun को Vibrix Technologies Private Limited चलाती है। बच्चों के यौन शोषण और उत्पीड़न (CSAE) और बाल यौन शोषण सामग्री (CSAM) के प्रति हमारी नीति शून्य सहनशीलता की है, किसी भी रूप में, ऐप में कहीं भी।',
+    sections: [
+      {
+        title: 'जो कभी भी अनुमत नहीं है',
+        list: [
+          'कोई भी फ़ोटो, वीडियो, ऑडियो, लाइव स्ट्रीम, मैसेज या लिंक जो किसी बच्चे को यौन रूप से दिखाए, जिसमें बनाई गई, एडिट की गई या AI से बनी सामग्री भी शामिल है।',
+          'ग्रूमिंग: यौन मकसद से किसी नाबालिग से दोस्ती करना, तारीफ़ करना, गिफ़्ट देना या मैसेज करना, या किसी नाबालिग से फ़ोटो माँगना।',
+          'सेक्सटॉर्शन, तस्करी, या किसी नाबालिग से मिलने की पेशकश करना, माँगना या इंतज़ाम करना।',
+          '18 साल से कम उम्र के किसी भी व्यक्ति का Dhun इस्तेमाल करना।',
+        ],
+      },
+      {
+        title: 'नाबालिगों को Dhun से दूर रखना',
+        list: [
+          'Dhun सिर्फ़ वयस्कों के लिए है। साइन अप करते समय हम जन्मतिथि पूछते हैं, और ऐप 18 से कम उम्र वाले किसी को साइन अप पूरा नहीं करने देता।',
+          'Google Play पर Dhun सिर्फ़ 18 साल और उससे ज़्यादा उम्र के लोगों के लिए है, और Google Play जिन अकाउंट को नाबालिग जानता है उन्हें इसे डाउनलोड नहीं करने देता।',
+          'हर होस्ट चेहरे की एक फ़ोटो देता है जिसे हमारी टीम देखती है, और हर बार लाइव जाने पर एक सेल्फ़ी, ताकि हम देख सकें कि कैमरे पर कौन है।',
+          'कॉइन खरीदने और गिफ़्ट भेजने के लिए पुष्टि किया हुआ वयस्क अकाउंट चाहिए।',
+          'अगर हमें पता चले कि कोई अकाउंट 18 से कम उम्र वाले का है, तो हम उसे बंद कर देते हैं।',
+        ],
+      },
+      {
+        title: 'रिपोर्ट कैसे करें',
+        body: [
+          <>
+            ऐप में किसी भी रूम, प्रोफ़ाइल या मैसेज को दो टैप में रिपोर्ट करें: उसे खोलें और Report चुनें। हर
+            रिपोर्ट हमारी टीम का एक इंसान देखता है। आप
+            कभी भी <a href="mailto:grievance@dhunlive.com">grievance@dhunlive.com</a> पर भी लिख सकते हैं।
+          </>,
+          <>
+            अगर कोई बच्चा तुरंत खतरे में है, तो 112 पर कॉल करें। आप बाल यौन शोषण सामग्री की रिपोर्ट भारत के
+            राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल <a href="https://cybercrime.gov.in">cybercrime.gov.in</a> पर
+            भी कर सकते हैं, या चाइल्डलाइन 1098 पर कॉल करें।
+          </>,
+        ],
+      },
+      {
+        title: 'हम क्या करते हैं',
+        list: [
+          'हम सामग्री तुरंत हटाते हैं, लाइव रूम बंद करते हैं और अकाउंट सस्पेंड करते हैं। बाल सुरक्षा के लिए सस्पेंड हुआ अकाउंट वापस नहीं होता।',
+          'हम रिपोर्ट, अकाउंट की जानकारी और जो कुछ भी हमने कैप्चर किया उसे सुरक्षित रखते हैं, ताकि अधिकारी कार्रवाई कर सकें।',
+          'लैंगिक अपराधों से बालकों का संरक्षण अधिनियम (POCSO), 2012 और सूचना प्रौद्योगिकी अधिनियम, 2000 के अनुसार हम बाल यौन शोषण सामग्री की रिपोर्ट भारतीय कानून प्रवर्तन एजेंसियों को, और National Center for Missing & Exploited Children (NCMEC) को करते हैं।',
+          'हम पुलिस और अन्य अधिकारियों के कानूनी अनुरोधों में पूरा सहयोग करते हैं।',
+        ],
+      },
+      {
+        title: 'संपर्क',
+        body: [
+          <>
+            Dhun बाल यौन शोषण सामग्री को कैसे रोकता और संभालता है, इस बारे में सवालों के लिए हमारे बाल सुरक्षा
+            संपर्क को <a href="mailto:grievance@dhunlive.com">grievance@dhunlive.com</a> पर लिखें। IT नियम,
+            2021 के तहत हम 24 घंटे के अंदर शिकायत की पुष्टि करते हैं।
           </>,
         ],
       },

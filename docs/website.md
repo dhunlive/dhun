@@ -29,7 +29,12 @@ These are on the page as placeholders and must be real before launch:
    never the legal name.
 3. **The mailboxes.** `support@`, `grievance@`, `hosts@` and `partners@dhunlive.com` must
    exist, as aliases on `dev@` at least. Every one is linked from the page.
-4. **Terms of service.** Still "before launch" in the footer; add the route once a lawyer has
+4. **Child safety standards** are live at `/child-safety` and `/hi/child-safety` (2026-12-01),
+   required by Google Play for social apps (Policy and programs › Child safety standards).
+   They state only what the app does: 18+ sign-up, Play's minor restriction, reviewed host
+   faces, in-app reports read by a person, suspension. No automated detection is claimed —
+   add it to the page when Hive (M9) is live, not before.
+5. **Terms of service.** Still "before launch" in the footer; add the route once a lawyer has
    written them. **The privacy policy is live** at `/privacy` and `/hi/privacy` (2026-11-23),
    written from what the code does — a lawyer should still review it. Every retention number
    in it comes from the code; change a purge job or `deleteAccount` and change the page (and

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-import { PrivacyPage } from '@/components/PrivacyPage';
+import { PolicyPage } from '@/components/PolicyPage';
 import { hi } from '@/content/copy';
 
 export const metadata: Metadata = {
@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <PrivacyPage lang='hi' />;
+  return <PolicyPage lang="hi" doc="privacy" path="/privacy" />;
 }

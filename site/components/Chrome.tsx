@@ -80,6 +80,9 @@ export function Footer({ copy, lang, home = false }: { copy: Copy; lang: Lang; h
           <li>
             <Link href={href(lang, '/privacy')}>{copy.foot.privacy}</Link>
           </li>
+          <li>
+            <Link href={href(lang, '/child-safety')}>{copy.foot.childSafety}</Link>
+          </li>
           <li className="soon">{copy.foot.terms}</li>
         </ul>
       </div>

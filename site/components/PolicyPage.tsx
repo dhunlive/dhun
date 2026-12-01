@@ -1,20 +1,31 @@
 import { Footer, Header } from '@/components/Chrome';
 import { copyFor, type Lang } from '@/content/copy';
 
-// The privacy policy (Play Console › App content › Privacy policy links here).
-// Every statement is true of the code as of the "updated" date: retention numbers
-// come from backend/src/workers/jobs/retention.ts and the event log / analytics
-// jobs, deletion from deleteAccount in account.service.ts. Change one, change
-// the other — and the date.
-export function PrivacyPage({ lang }: { lang: Lang }) {
+// A long policy page. Two today, both linked from Play Console:
+//  · privacy      — App content › Privacy policy. Retention numbers come from
+//                   backend/src/workers/jobs/retention.ts and the event log /
+//                   analytics jobs, deletion from deleteAccount.
+//  · childSafety  — Child safety standards (required for social apps). States
+//                   only what the app and the review queue actually do.
+// Every statement is true of the code as of the page's "updated" date. Change
+// the code, change the page — and the date.
+export function PolicyPage({
+  lang,
+  doc,
+  path,
+}: {
+  lang: Lang;
+  doc: 'privacy' | 'childSafety';
+  path: string;
+}) {
   const c = copyFor(lang);
-  const p = c.privacy;
+  const p = c[doc];
   return (
     <div lang={lang} className={`lang-${lang}`}>
       <a className="skip" href="#main">
         {c.skip}
       </a>
-      <Header copy={c} lang={lang} path="/privacy" tone="light" sections={false} />
+      <Header copy={c} lang={lang} path={path} tone="light" sections={false} />
 
       <main id="main" className="doc">
         <div className="wrap">
